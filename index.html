@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSY 1010 Ikigai Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="course-label">PSY 1010</p>
+      <h1>Ikigai Quest</h1>
+      <p class="subtitle">Discover your reason for being through identity, motivation, strengths, purpose, and future planning.</p>
+      <button id="startBtn">Begin Journey</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="studentInfo" class="card">
+      <h2>Before You Begin</h2>
+      <label>Your Name</label>
+      <input id="studentName" type="text" placeholder="Enter your name" />
+
+      <label>Future Career Interest, if you have one</label>
+      <input id="careerInterest" type="text" placeholder="Optional" />
+
+      <button id="saveInfoBtn">Start Quest</button>
+    </section>
+
+    <section id="quest" class="hidden">
+      <div class="progress-area">
+        <p id="progressText">World 1 of 7</p>
+        <div class="progress-bar"><div id="progressFill"></div></div>
+      </div>
+
+      <article class="world card" id="worldCard">
+        <h2 id="worldTitle"></h2>
+        <p id="worldDescription"></p>
+        <div id="activityArea"></div>
+        <button id="nextBtn">Continue</button>
+      </article>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>Your Ikigai Profile</h2>
+      <div id="profileOutput"></div>
+      <button onclick="window.print()">Print or Save as PDF</button>
+      <button id="downloadBtn">Download My Reflection</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>PSY 1010 Ikigai Quest | Purpose, motivation, identity, and future development</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
